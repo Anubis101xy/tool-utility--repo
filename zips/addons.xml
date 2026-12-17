@@ -33,7 +33,7 @@
   </extension>
 </addon>
 
-<addon id="plugin.video.torbox" name="TorBox" version="1.25.3" provider-name="Anubis101xy">
+<addon id="plugin.video.torbox" name="TorBox" version="1.25.4" provider-name="Anubis101xy">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
     <import addon="script.module.requests" version="2.22.0"/>
@@ -56,7 +56,7 @@
   </extension>
 </addon>
 
-<addon id="plugin.video.torutilitybox" name="TorUtilityBox" version="1.17.3" provider-name="Anubis101xy">
+<addon id="plugin.video.torutilitybox" name="TorUtilityBox" version="1.17.4" provider-name="Anubis101xy">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
     <import addon="script.module.requests" version="2.22.0"/>
